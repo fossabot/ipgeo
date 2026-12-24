@@ -1,4 +1,6 @@
 # ipgeo
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fkibaamor%2Fipgeo.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fkibaamor%2Fipgeo?ref=badge_shield)
+
 
 `ipgeo` resolves IPv4 and IPv6 addresses to geographic and network information.
 
@@ -203,3 +205,6 @@ When reporting a CLI bug, please include the input that reproduces it, the expec
 ## License
 
 Apache License 2.0. See [LICENSE](./LICENSE).
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fkibaamor%2Fipgeo.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fkibaamor%2Fipgeo?ref=badge_large)
